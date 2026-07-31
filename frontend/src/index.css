@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Hind Siliguri', 'Poppins', sans-serif;
+  background: #F2F6F3;
+  color: #1C2B2A;
+  margin: 0;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  #rx-print, #rx-print * { visibility: visible; }
+  #rx-print { position: absolute; left: 0; top: 0; width: 100%; }
+}
